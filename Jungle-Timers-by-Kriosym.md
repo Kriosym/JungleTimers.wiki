@@ -1,5 +1,7 @@
 Click [here](https://dl.dropboxusercontent.com/u/43201238/JungleTimers.exe) to download the Latest Binary installer for Jungle Timers.
 
+Click [here] (https://github.com/Kriosym/JungleTimers/commits?author=Kriosym) for version history/commits.
+
 Greetings Summoners!
 
 Jungle Timers by Kriosym is a Server/Client (or standalone) Application to time jungle respawns in 5v5 Summoners Rift. 

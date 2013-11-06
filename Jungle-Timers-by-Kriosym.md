@@ -21,7 +21,7 @@ Some tips -
 * You can toggle the annoying opening music off by clicking the speaker icon at top-right, this preference is remembered (it wont play again at next launch).
 
 Known Bugs - 
-* v1.6a and below may not launch the updater as expected. Users of versions below this should re-download v1.6b or higher (Latest Release Binary Installer is always [here](https://dl.dropboxusercontent.com/u/43201238/JungleTimers.exe)).
+* v1.6a and below may not launch the updater as expected. Users of versions below this should re-download v1.6b or higher (Latest Release Binary Installer is always [here](https://dl.dropboxusercontent.com/u/43201238/Update_Downloader.exe)).
 * Some networks may not be able to access the host, as port 11000 is nonstandard. A user-configurable port option is coming soon.
 * Hotkey definitions in options menu are auto-populated from generic dictionary. There are duplicate keys as well as invalid keys listed. Use trial and error to see what works for your PC. This will need to be cleaned up at some point but is kind of low on my priority list at the moment (Read: ITS BORING TO FIX!)
 

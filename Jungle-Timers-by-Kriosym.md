@@ -1,4 +1,4 @@
-Click [here](https://dl.dropboxusercontent.com/u/43201238/JungleTimers.exe) to download the Latest Binary installer for Jungle Timers.
+Click [here](https://dl.dropboxusercontent.com/u/43201238/Update_Downloader.exe) to download the Latest Binary installer for Jungle Timers.
 
 Click [here] (https://github.com/Kriosym/JungleTimers/commits?author=Kriosym) for version history/commits.
 

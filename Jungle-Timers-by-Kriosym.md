@@ -1,3 +1,6 @@
+!! OUTDATED !!
+This project hasn't been touched since 2013. I don't play LoL much these days, and I know there have been changes to the Jungle respawn times and the camps themselves, as well as the awareness mechanics, so the use for this application is probably pretty low at this point as well.
+
 Click [here](https://dl.dropboxusercontent.com/u/43201238/Update_Downloader.exe) to download the Latest Binary installer for Jungle Timers.
 
 Click [here] (https://github.com/Kriosym/JungleTimers/commits?author=Kriosym) for version history/commits.
